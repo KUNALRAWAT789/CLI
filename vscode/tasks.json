@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "build ccli project", 
+            "command": "C:/msys64/mingw64/bin/g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "launch.c++", 
+                "-std=c++17",
+                "-lstdc++fs", 
+                "-o",
+                "${workspaceFolder}/launch.exe" 
+            ],
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Compiles the CCLI project for running and debugging."
+        }
+    ]
+}
